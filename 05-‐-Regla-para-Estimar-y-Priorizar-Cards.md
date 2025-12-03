@@ -1,0 +1,276 @@
+# ⚖️ Gobierno del Esfuerzo, la Urgencia y el Compromiso Real
+
+Esta página define cómo se **mide el trabajo**, cómo se **ordena por urgencia real** y cómo se **decide qué entra a cada Sprint**, evitando:
+- sobrecarga oculta,
+- falsas urgencias,
+- planificación ilusoria.
+
+El tablero debe reflejar **capacidad real**, no deseo de avance.
+
+---
+
+## 1) 🧩 Qué Cards se Estiman y Cuáles No
+
+En el sistema conviven tres tipos de Cards. **Solo una se estima en horas.**
+
+### 📘 Iniciativa
+- No se estima en horas.
+- Es un contenedor estratégico.
+- Se mide por estado: `Active`, `Paused`, `Closed`.
+
+### 🧩 Feature
+- No se estima en horas.
+- Se mide por avance funcional (%).
+- Representa valor entregable al proyecto.
+
+### 🔧 Task
+- ✅ Sí se estima en horas.
+- Es la única unidad que **consume capacidad del Dev**.
+- Es la única que **puede entrar al Sprint**.
+
+**Regla dura:**  
+Si algo va a consumir tiempo de un Dev, **tiene que ser una Task y estar estimada**.
+
+Esto evita:
+- trabajo “invisible”,
+- consumo de horas sin control,
+- desvíos imposibles de explicar a posteriori.
+
+---
+
+## 2) ⏱️ Unidad Oficial de Estimación
+
+Todas las Tasks se estiman solo en estos bloques:
+
+´1 h – 2 h – 4 h – 8 h – 16 h´
+
+
+No se permiten:
+- valores intermedios (3 h, 5 h, 6 h),
+- decimales,
+- ni “aproximados finos”.
+
+**Fundamento técnico**
+- La incertidumbre real del software no justifica precisión de media hora.
+- La estimación es un **orden de magnitud**, no una predicción exacta.
+- Los bloques permiten:
+  - mover trabajo entre sprints,
+  - redividir Tasks grandes,
+  - detectar rápidamente subestimaciones.
+
+**Regla de control:**  
+- Una Task `>16 h` está mal descompuesta.  
+- Una Task `<1 h` suele ser ruido operativo.
+
+---
+
+## 3) 🧠 Qué se Tiene en Cuenta al Estimar una Task
+
+El Dev debe considerar explícitamente:
+- Complejidad técnica.
+- Grado de incertidumbre.
+- Dependencias externas.
+- Experiencia previa.
+- Riesgo de retrabajo.
+- Cantidad de validaciones necesarias.
+
+La estimación no parte del optimismo, parte del **peor escenario razonable**.
+
+---
+
+## 4) 🔀 Ajuste por Carga Cognitiva (Multiproyecto)
+
+El esfuerzo base **no es el esfuerzo real** si la persona trabaja en más de un proyecto.
+
+**Ajuste obligatorio**
+
+´
+1 proyecto activo → × 1.00
+2 proyectos activos → × 1.10
+3 o más proyectos → × 1.20
+´
+
+
+**Fórmula operativa**
+
+**Fundamento operativo**
+Cambiar de proyecto implica:
+- rearmar contexto mental,
+- recordar decisiones previas,
+- entender estados intermedios,
+- validar supuestos.
+
+Ese tiempo no produce avance funcional directo, pero **sí consume energía y horas reales**.
+
+**Regla dura:**  
+Toda Task planificada debe usar **esfuerzo ajustado**, no esfuerzo base.
+
+No aplicar este ajuste genera:
+- sprints sistemáticamente incumplidos,
+- falsa percepción de baja productividad,
+- presión estructural sobre el equipo.
+
+---
+
+## 5) 📊 Capacidad Real vs. Capacidad Teórica
+
+**Referencia del sistema**
+- Capacidad semanal teórica: **30 h**
+- Capacidad máxima planificable: **26 h**
+- Buffer obligatorio: **4 h**
+
+El buffer absorbe:
+- reuniones imprevistas,
+- bloqueos de terceros,
+- pruebas fallidas,
+- validaciones tardías,
+- soporte urgente.
+
+**Regla de planificación:**  
+Nunca se planifican más de **26 h por Dev**.
+
+Planificar 30/30 equivale a asumir que:
+- no habrá errores,
+- no habrá bloqueos,
+- no habrá cambios.
+
+Eso **nunca ocurre** en sistemas reales.
+
+---
+
+## 6) ✅ Filtro de Entrada de una Task al Sprint
+
+Una Task solo entra al Sprint si cumple **todas** estas condiciones:
+
+- Tiene Feature padre.
+- Tiene esfuerzo base.
+- Tiene esfuerzo ajustado.
+- Tiene responsable asignado.
+- Entra dentro de la capacidad real del Dev.
+- No tiene bloqueos conocidos.
+- Tiene criterio de cierre definido.
+
+Si falla una sola condición:
+- ❌ No entra al Sprint.
+- ✅ Queda para replanificación.
+
+Esto garantiza que el Sprint represente **trabajo ejecutable**, no una lista de deseos.
+
+---
+
+# 🎯 PRIORIDAD DE CARDS
+
+## 7) Dónde se Define la Prioridad
+
+La prioridad se maneja en **dos planos**:
+
+**Prioridad de Feature**
+- Define qué parte del proyecto se trabaja ahora.
+- La establece liderazgo técnico con validación de negocio.
+- Impacta en asignación de capacidad y áreas en espera.
+
+**Prioridad de Task**
+- Define el orden interno de ejecución dentro de una Feature activa.
+
+**Regla absoluta:**  
+Nunca se planifican Tasks de Features **sin prioridad activa**.
+
+---
+
+## 8) 📶 Escala Oficial de Prioridad de Tasks
+
+| Prioridad | Definición Operativa |
+|----------|-----------------------|
+| P1 | Si no se hace, se detiene la Feature o el proceso productivo |
+| P2 | Si no se hace, se frena una parte importante de la Feature |
+| P3 | Aporta avance, pero no bloquea |
+| P4 | Ajuste menor, no afecta el progreso |
+
+La prioridad no expresa voluntad, expresa **impacto técnico real**.
+
+---
+
+## 9) 🔄 Orden Correcto entre Prioridad, Esfuerzo y Capacidad
+
+´Se define la Feature prioritaria
+→ Se definen sus Tasks candidatas
+→ Se estima cada Task
+→ Se ajusta por carga cognitiva
+→ Se valida contra la capacidad real
+→ Recién entonces se ordenan por prioridad
+→ Entran al sprint solo las que entran en capacidad´
+
+
+
+Nunca al revés.
+
+---
+
+## 10) 🚨 Cuando “Todo es Prioritario”
+
+Orden técnico de decisión:
+1. Bloqueos productivos.
+2. Riesgos de corte de servicio.
+3. Compromisos externos.
+4. Avance normal de proyecto.
+5. Mejora interna.
+
+Y además se debe:
+- bajar Tasks,
+- postergar Features,
+- o reasignar capacidad.
+
+Si todo es P1, el sistema **pierde capacidad de decisión**.
+
+---
+
+## 11) ⏭️ Qué Pasa con una Task No Finalizada
+
+Una Task no finalizada **no se hereda automáticamente** al Sprint siguiente.
+
+Debe pasar por:
+- nueva estimación,
+- nueva validación contra capacidad,
+- nueva asignación de prioridad.
+
+Arrastrar Tasks por inercia:
+- oculta desvíos,
+- falsea estadísticas,
+- acumula deuda de planificación.
+
+---
+
+## 12) 🧪 Diferencia entre “Trabajo” y “Avance”
+
+- **Trabajo:** tiempo invertido por el Dev.
+- **Avance:** impacto funcional real en la Feature.
+
+Solo cuenta como avance lo que:
+- está validado,
+- tiene evidencia,
+- movió el estado funcional del sistema.
+
+---
+
+## 13) 🧱 Principio Final de Coherencia del Sistema
+
+- No se prioriza sin estimar.
+- No se estima sin capacidad.
+- No se planifica sin pasar filtros.
+
+Romper ese orden genera:
+- sobrecarga crónica,
+- incumplimientos recurrentes,
+- pérdida de confiabilidad del tablero.
+
+---
+
+## 14) 📌 Resumen Ejecutivo (para Gerencia)
+
+- Solo las **Tasks** se estiman.
+- La estimación siempre es en **bloques**.
+- El esfuerzo siempre se **ajusta por multiproyecto**.
+- La planificación real es **máximo 26 h por persona**.
+- La prioridad se define por **impacto técnico real**, no por urgencias subjetivas.
+- Solo entra al Sprint lo que **pasa todos los filtros de realidad**.
+
