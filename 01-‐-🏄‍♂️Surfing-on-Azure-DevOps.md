@@ -22,10 +22,9 @@ Estos estándares buscan ordenar el esfuerzo para que el crecimiento sea **soste
 
 Todo lo que figure en esta Wiki se basa en:
 
-- **Horas reales**, no puntos abstractos.
-- **Impacto operativo observable**, no percepciones.
-- **Capacidad física del Sprint**, no deseo de entrega.
-- **Reglas comunes**, iguales para todos.
+- **Impacto operativo observable**.
+- **Capacidad física del Sprint**.
+- **Reglas para ayudar a tomar decisiones**.
 
 Estas normas **no están pensadas para controlar personas**, sino para **cuidar al equipo, mejorar la coordinación y reducir el desgaste operativo**.
 
@@ -36,12 +35,10 @@ Estas normas **no están pensadas para controlar personas**, sino para **cuidar 
 
 ## ⚠️ Nota de Uso
 
-Esta Wiki es un **marco vivo de ingeniería y trabajo colaborativo**.  
-Evoluciona con la realidad, con los datos y con la experiencia del equipo.  
-No se ajusta por sensaciones aisladas ni urgencias circunstanciales: se adapta cuando hay **evidencia, aprendizaje y mejora constante**.
+Esta Wiki es un **marco de ingeniería y trabajo colaborativo**.  
+Evoluciona basada en datos y con la experiencia del equipo.  
+Se ajusta cuando hay **evidencia, aprendizaje y mejora constante**.
 
-Cambiar sin criterio genera ruido.  
-Cambiar con fundamento construye excelencia.
 
 ---
 
