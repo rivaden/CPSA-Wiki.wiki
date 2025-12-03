@@ -43,3 +43,99 @@ Estos prefijos pueden usarse en títulos de **TKS o Subtasks**, pero **NO crean 
 
 ## 4) Jerarquía Oficial de Trabajo
 
+<img width="376" height="81" alt="image" src="https://github.com/user-attachments/assets/f091f8f4-b1cb-4ab3-9d9b-2b4880b124de" />
+
+
+### Principios
+- Toda ejecución real **pasa por una TKS**.
+- BUG, DOC, RFC y MEJ **viven como Subtasks** si dependen de una Feature activa.
+- La Feature se gestiona por **una TKS responsable + sus Subtasks**.
+- No se permite que BUG/DOC/RFC/MEJ compitan como Tasks **sin justificación técnica**.
+
+---
+
+## 5) Convención Oficial de Nombres
+
+### Formato obligatorio del título
+<img width="245" height="24" alt="image" src="https://github.com/user-attachments/assets/7685103b-0451-4cdf-8b09-f3f472de4b3e" />
+
+
+### Ejemplos válidos
+- `[ITV] - Automatizar circuito contable`
+- `[FTR] - Generar asientos contables automáticos`
+- `[TKS] - Implementar alta de operaciones`
+- `[BUG] - Corregir validación de moneda`
+- `[RFC] - Separar capa de validaciones`
+- `[DOC] - Manual de uso para Tesorería`
+- `[MEJ] - Validar duplicados antes de grabar`
+
+### Prohibiciones
+- No usar títulos genéricos.
+- No repetir el tipo en el texto.
+- No usar más de un prefijo.
+- No escribir todo en mayúsculas.
+
+---
+
+## 6) Uso Correcto de Subtasks Técnicas
+
+### Regla Base
+Todo lo que **no entrega valor autónomo al negocio** es **Subtask**.
+
+### Por defecto
+- BUG → Subtask  
+- DOC → Subtask  
+- RFC → Subtask  
+- MEJ → Subtask  
+
+### Excepciones (pueden ser TKS independientes)
+- **BUG:** Incidente real en PRD.  
+- **DOC:** Documentación transversal del sistema.  
+- **RFC:** Refactor estructural que afecta múltiples módulos.  
+- **MEJ:** Mejora estratégica que debe tratarse como Feature.
+
+---
+
+## 7) Ejemplo Completo Normalizado
+
+<img width="264" height="153" alt="image" src="https://github.com/user-attachments/assets/1ab2abce-9ce0-443e-a888-f5df24690bee" />
+
+
+---
+
+## 8) Reglas Operativas para el Equipo
+
+1. Toda Feature del Sprint debe tener **al menos una TKS principal**.
+2. Todo BUG/DOC/RFC/MEJ asociado a una Feature debe colgar como **Subtask de una TKS**.
+3. Solo se crean como **TKS** cuando **no dependen de ninguna Feature activa**.
+4. Las **horas, la prioridad y el avance** se consolidan en la **TKS principal**.
+5. Una Feature solo se cierra cuando:
+   - La TKS está cerrada.
+   - Todas sus Subtasks están cerradas.
+
+---
+
+## 9) Impacto en Gestión y Reporting
+
+Este modelo garantiza:
+
+- Burndown limpio.
+- Medición real de esfuerzo por Feature.
+- Trazabilidad clara entre negocio y ejecución.
+- Queries simples por prefijo.
+- Eliminación de Tasks sueltas sin dueño.
+
+---
+
+## 10) Resumen Ultra Corto
+
+- ITV → FTR → TKS → Subtasks técnicas  
+- BUG / DOC / RFC / MEJ indican **tipo de trabajo**, no nivel  
+- Toda ejecución pasa por **una TKS responsable**  
+- La Feature se controla por la **TKS**, no por subtasks sueltas  
+
+
+
+
+
+
