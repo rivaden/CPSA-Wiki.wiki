@@ -123,8 +123,4 @@ Cada martes se realiza la reunión para:
 > **El avance se mide a nivel de Features  
 > y se gobierna a nivel de Iniciativas.**
 
-Metáfora operativa:
 
-- Las **Tasks** son los **ladrillos**.
-- Las **Features** son el **edificio**.
-- Las **Iniciativas** son la **ciudad**.
