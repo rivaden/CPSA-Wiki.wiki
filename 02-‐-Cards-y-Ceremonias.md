@@ -5,10 +5,35 @@
 
 ---
 
-## 1. ¿Qué es una Card en el Dashboard?
+## 1. 🗂️ ¿Qué es una Card en Azure DevOps?
 
-Una **Card en Azure DevOps** es la **unidad básica de trabajo y control**.  
-Cada Card representa un **elemento concreto de ejecución** asignado a tu equipo, con una **jerarquía clara** y un **rol definido**.
+Una **Card** es la **representación visual** de un **Work Item** dentro de un tablero (*DashBoard*, *Backlog* o *Sprint*).
+
+Un **Work Item** es el **registro formal** de la unidad de trabajo en Azure DevOps.  
+Es la entidad que guarda:
+
+- tipo (ITV, FTR, TKS, Subtask, BUG, etc.),
+- estado,
+- responsable,
+- prioridad,
+- esfuerzo,
+- relaciones jerárquicas,
+- historial de cambios.
+
+La **Card** simplemente muestra ese Work Item en un formato **operativo**, pensado para gestionar el trabajo diario.
+
+---
+
+## 📌 Qué representa cada Card / Work Item
+
+Cada Card corresponde a:
+
+- Un **trabajo concreto**.  
+- Un **tipo definido** (ITV, FTR, TKS, Subtask, BUG, etc.).  
+- Un **responsable** claro.  
+- Una **prioridad** y un **esfuerzo**.  
+- Relaciones jerárquicas formales (ITV → FTR → TKS → Subtasks).  
+- **Trazabilidad completa** extremo a extremo.
 
 No son simples tareas sueltas: son **piezas estructuradas dentro de un esquema mayor de gobierno y trazabilidad**.
 
