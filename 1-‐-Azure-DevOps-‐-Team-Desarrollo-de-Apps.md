@@ -33,7 +33,8 @@ Cada Task **debe estar asociada a una Feature** y producir un **resultado técni
 ### Regla de Trazabilidad (Obligatoria)
 
 Toda Card **debe respetar estrictamente** la siguiente cadena jerárquica:
-<img width="322" height="70" alt="image" src="https://github.com/user-attachments/assets/a9a5df11-e95b-4fe1-bfe4-d9f2220f59aa" />
+
+  `Task → Feature → Iniciativa`.
 
 ---
 
