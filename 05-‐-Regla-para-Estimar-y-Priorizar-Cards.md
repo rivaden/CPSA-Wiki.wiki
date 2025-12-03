@@ -1,11 +1,12 @@
-# ⚖️ Gobierno del Esfuerzo, la Urgencia y el Compromiso Real
+# ⚖️ Modelo de Asignación de Esfuerzo y Prioridad Operativa
 
 Esta página define cómo se **mide el trabajo**, cómo se **ordena por urgencia real** y cómo se **decide qué entra a cada Sprint**, evitando:
-- sobrecarga oculta,
-- falsas urgencias,
-- planificación ilusoria.
+- sobrecargas de trabajo,
+- falsas tareas prioritarias,
+- planificación y organización,
+- eficiencia en trabajo.
 
-El tablero debe reflejar **capacidad real**, no deseo de avance.
+El tablero debe reflejar **capacidad real**.
 
 ---
 
