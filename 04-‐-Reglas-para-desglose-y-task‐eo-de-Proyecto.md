@@ -1,5 +1,5 @@
 # 🧭 Gestión del Trabajo desde el Ingreso del Proyecto
-**De Proyecto → Iniciativa → Features → Tasks → Sprints**
+**Del Backlog de Proyectos → Iniciativa → Features → Tasks → Sprints**
 
 Esta página define cómo se **organiza, desglosa y planifica el trabajo** desde que entra un proyecto hasta su ejecución semanal, de forma **clara, trazable y controlada**.
 
@@ -84,12 +84,12 @@ Solo cuando una Feature está **activa**:
 - Cada Task representa una **acción técnica concreta y verificable**.
 
 ### Ejemplo
-**Feature:** Integración con SAP  
+**Feature:** Integración con el Sistema de Despacho
 **Tasks:**
 - Analizar estructura de interfaz
 - Mapear campos
 - Probar envío en QA
-- Validar asientos
+- Validar datos de integración
 
 ### Reglas
 - Toda Task debe tener **Feature padre obligatoriamente**.
@@ -131,7 +131,7 @@ El trabajo se separa en **tres capas**:
 
 En el orden real de trabajo:
 
-    🚀 Llega un Proyecto
+    🚀 Llega un Proyecto al Backlog
             │
             ▼
     📘 Se crea la Iniciativa
