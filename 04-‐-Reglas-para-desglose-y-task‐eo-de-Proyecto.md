@@ -12,9 +12,9 @@ El objetivo del sistema es simple:
 
 Cuando llega una demanda nueva, puede originarse por:
 
-- Pedido de negocio
+- Pedido del negocio
 - Pedido de gerencia
-- Necesidad técnica estructural
+- Necesidad técnica estructural 
 
 Se aplica **SIEMPRE** este orden:
 
@@ -47,9 +47,9 @@ Cada Feature representa, por ejemplo:
 ### Ejemplo
 **Iniciativa:** Sistema de Gestión de Combustibles  
 **Features:**
-- Integración con SAP
-- Módulo de Medición
-- Módulo de Tanques
+- Integración con el Sistema de Despacho
+- Módulo de Laboratorio Químico
+- Módulo de Registraciones de Movimientos de Tanques
 - Reportes Operativos
 
 ### Reglas
