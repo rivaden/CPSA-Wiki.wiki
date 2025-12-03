@@ -29,17 +29,17 @@ Unidad mínima de ejecución.
 Cada Task **debe estar asociada a una Feature** y producir un **resultado técnico verificable**.
 
 ---
+##### Regla de Trazabilidad (Obligatoria)
 
-### Regla de Trazabilidad (Obligatoria)
-
-Siempre se debe cumplir la cadena:
+Toda Card **debe respetar estrictamente** la siguiente cadena jerárquica:
 
 Task → pertenece a una Feature
 Feature → pertenece a una Iniciativa
 
-Ejemplo real de tu estructura:
 
-Iniciativa 272 – GCOM
+##Ejemplo real de tu estructura:
+
+##Iniciativa 272 – GCOM
  ├─ Feature 744 – Implementación CTCO
  │   ├─ Task 701 – Discovery CTCO – Gas Natural
  │   ├─ Task 944 – Discovery CTCO – Combustible Líquidos
@@ -47,7 +47,6 @@ Iniciativa 272 – GCOM
  ├─ Feature 692 – Implementación CTM
  ├─ Feature 693 – Implementación NP-PN
  └─ Feature 876 – Implementación CTSL
-
 
 
 Una Card que no respete esta jerarquía **no es válida dentro del sistema**.
