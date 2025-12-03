@@ -12,9 +12,7 @@ El objetivo de estos estándares es **simple y concreto**:
 - Reduccir discusiones subjetivas en instancias de planning y seguimiento.
 - Transformar prioridades y esfuerzo en **decisiones técnicas trazables**.
 
-La organización individual fortalece al equipo en su conjunto:  
-cuando cada uno planifica mejor su trabajo, **todos ganamos en coordinación, claridad, cumplimiento y resultados**.  
-Estos estándares buscan ordenar el esfuerzo para que el crecimiento sea **sostenido, previsible y compartido**.
+La organización individual fortalece al equipo en su conjunto desde los esfuerzos individuales.
 
 ---
 
@@ -25,8 +23,6 @@ Todo lo que figure en esta Wiki se basa en:
 - **Impacto operativo observable**.
 - **Capacidad física del Sprint**.
 - **Reglas para ayudar a tomar decisiones**.
-
-Estas normas **no están pensadas para controlar personas**, sino para **cuidar al equipo, mejorar la coordinación y reducir el desgaste operativo**.
 
 > Si una Task no cumple estas reglas, **no entra al Sprint**.  
 > La regla protege al equipo, la planificación y la calidad de las entregas.
