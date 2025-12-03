@@ -88,24 +88,24 @@ Debe contener como mínimo:
 
 ## 4. Marco de Trabajo: Cierres y Planning Semanal
 
-### 4.1 Viernes — Cierre Técnico y Planning Personal
+### 4.1 Viernes — Cierre Técnico / Planning
 
-Cada viernes por la tarde, cada integrante realiza su **cierre técnico interno** con estos objetivos:
+El viernes por la tarde cada integrante usa el espacio para **una de estas dos cosas**:
 
-- Consolidar lo trabajado en cada **Task**.
-- Actualizar su **dashboard personal** con estado real.
-- Planificar la **semana siguiente**.
-- Preparar qué avances se mostrarán el **martes**.
+#### A) Planning de nuevo trabajo (nuevas Iniciativas / Features / Tasks)
 
----
+- Registrar la nueva **Iniciativa / Feature / Tasks** en Azure DevOps.
+- Definir objetivo técnico de la semana siguiente.
+- Estimar esfuerzo y asignar responsables.
+- Verificar que se respete la trazabilidad:  
+  `Task → Feature → Iniciativa`.
 
-### 4.2 Martes — Reunión de Coordinación y Avances
+#### B) Registro de avances para la revisión del martes
 
-Cada martes se realiza la reunión para:
-
-- Mostrar el avance **consolidado de Features**.
-- Alinear **dependencias y riesgos** entre proyectos.
-- Ajustar **prioridades** si es necesario.
+- Consolidar lo trabajado en cada **Task activa**.
+- Actualizar el **dashboard personal** con estado real (horas, estado, bloqueos).
+- Cerrar Tasks completadas o pasar a `Blocked` / `Investigate` según corresponda.
+- Dejar claro qué avance se mostrará el **martes** a nivel de **Feature**.
 
 ---
 
