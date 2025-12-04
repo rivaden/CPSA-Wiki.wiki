@@ -42,7 +42,7 @@ Esto evita:
 ## 2) ⏱️ Unidad Oficial de Estimación
 
 Todas las Tasks se estiman solo en estos bloques:
-´> 1 h – 2 h – 4 h – 8 h – 16 h´
+> **1 h – 2 h – 4 h – 8 h – 16 h**
 
 No se permiten:
 - valores intermedios (3 h, 5 h, 6 h),
@@ -83,12 +83,9 @@ El esfuerzo base **no es el esfuerzo real** si la persona trabaja en más de un 
 
 **Ajuste obligatorio**
 
-´
-1 proyecto activo → × 1.00
-2 proyectos activos → × 1.10
-3 o más proyectos → × 1.20
-´
-
+> **1 proyecto activo → × 1.00**
+> **2 proyectos activos → × 1.10**
+> **3 o más proyectos → × 1.20**
 
 **Fórmula operativa**
 
