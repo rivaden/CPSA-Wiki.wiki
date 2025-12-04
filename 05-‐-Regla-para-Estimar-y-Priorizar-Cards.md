@@ -157,9 +157,8 @@ Esto garantiza que el Sprint represente **trabajo ejecutable**, no una lista de 
 
 ---
 
-# 🎯 PRIORIDAD DE CARDS
-
-## 7) Dónde se Define la Prioridad
+## 7)  🎯 Prioridades de Cards
+#Dónde se Define la Prioridad
 
 La prioridad se maneja en **dos planos**:
 
