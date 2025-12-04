@@ -78,16 +78,19 @@ La estimación no parte del optimismo, parte del **peor escenario razonable**.
 ---
 
 ## 4) 🔀 Ajuste por Carga Cognitiva (Multiproyecto)
-
 El esfuerzo base **no es el esfuerzo real** si la persona trabaja en más de un proyecto.
 
-**Ajuste obligatorio**
+### 📊 Tabla de Ajuste por Carga Cognitiva (Multiproyecto)
+> **Nota:** Estos factores no provienen de una constante científica exacta.  
+> Son una **calibración de ingeniería de gestión**, basada en evidencia empírica sobre **coste de cambio de contexto y multitarea** en ingeniería de software.  
+> Su fundamento principal proviene de **Gerald M. Weinberg — *Quality Software Management: Systems Thinking***, y de su aplicación práctica en marcos **Lean / Kanban (WIP, Little’s Law)** para gestión de capacidad en equipos técnicos.
 
-> **1 proyecto activo → × 1.00**
+| Cantidad de proyectos activos | Impacto típico observado en productividad | Factor de ajuste usado |
+|--------------------------------|--------------------------------------------|-------------------------|
+| 1 proyecto                     | 0 %                                        | × 1.00 |
+| 2 proyectos                    | 10–25 %                                    | × 1.10 |
+| 3 o más proyectos              | 25–40 % +                                  | × 1.20 |
 
-> **2 proyectos activos → × 1.10**
-
-> **3 o más proyectos → × 1.20**
 
 **Fórmula operativa**
 
