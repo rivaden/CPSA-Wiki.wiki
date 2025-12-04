@@ -92,8 +92,6 @@ El esfuerzo base **no es el esfuerzo real** si la persona trabaja en más de un 
 | 3 o más proyectos              | 25–40 % +                                  | × 1.20 |
 
 
-**Fórmula operativa**
-
 **Fundamento operativo**
 Cambiar de proyecto implica:
 - rearmar contexto mental,
