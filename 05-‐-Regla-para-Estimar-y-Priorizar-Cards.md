@@ -178,7 +178,7 @@ Nunca se planifican Tasks de Features **sin prioridad activa**.
 
 ---
 
-## 8) 📶 Escala Oficial de Prioridad de Tasks — Versión Final Operativa
+## 8) 📶 Escala de Prioridad de Tasks
 
 | Prioridad | Nombre corto          | Qué se bloquea si NO se hace                                   | Indicadores técnicos observables                                                                 | Tratamiento en el Sprint                                                                 |
 |------------|------------------------|------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|
