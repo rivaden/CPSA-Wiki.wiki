@@ -84,7 +84,9 @@ El esfuerzo base **no es el esfuerzo real** si la persona trabaja en más de un 
 **Ajuste obligatorio**
 
 > **1 proyecto activo → × 1.00**
+
 > **2 proyectos activos → × 1.10**
+
 > **3 o más proyectos → × 1.20**
 
 **Fórmula operativa**
