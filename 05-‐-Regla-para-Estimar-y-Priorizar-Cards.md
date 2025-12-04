@@ -42,9 +42,7 @@ Esto evita:
 ## 2) ⏱️ Unidad Oficial de Estimación
 
 Todas las Tasks se estiman solo en estos bloques:
-
-´1 h – 2 h – 4 h – 8 h – 16 h´
-
+´> 1 h – 2 h – 4 h – 8 h – 16 h´
 
 No se permiten:
 - valores intermedios (3 h, 5 h, 6 h),
