@@ -218,39 +218,11 @@ Este esquema, combinado con el **modelo de esfuerzo y capacidad**, convierte la 
 
 ## 9) 🔄 Orden Correcto entre Prioridad, Esfuerzo y Capacidad
 
-´Se define la Feature prioritaria
-→ Se definen sus Tasks candidatas
-→ Se estima cada Task
-→ Se ajusta por carga cognitiva
-→ Se valida contra la capacidad real
-→ Recién entonces se ordenan por prioridad
-→ Entran al sprint solo las que entran en capacidad´
-
-
-
-Nunca al revés.
+<img width="486" height="929" alt="image" src="https://github.com/user-attachments/assets/cd5f7596-9880-4498-9cef-be06760d8900" />
 
 ---
 
-## 10) 🚨 Cuando “Todo es Prioritario”
-
-Orden técnico de decisión:
-1. Bloqueos productivos.
-2. Riesgos de corte de servicio.
-3. Compromisos externos.
-4. Avance normal de proyecto.
-5. Mejora interna.
-
-Y además se debe:
-- bajar Tasks,
-- postergar Features,
-- o reasignar capacidad.
-
-Si todo es P1, el sistema **pierde capacidad de decisión**.
-
----
-
-## 11) ⏭️ Qué Pasa con una Task No Finalizada
+## 10) ⏭️ Qué Pasa con una Task No Finalizada
 
 Una Task no finalizada **no se hereda automáticamente** al Sprint siguiente.
 
@@ -259,13 +231,8 @@ Debe pasar por:
 - nueva validación contra capacidad,
 - nueva asignación de prioridad.
 
-Arrastrar Tasks por inercia:
-- oculta desvíos,
-- falsea estadísticas,
-- acumula deuda de planificación.
-
 ---
-## 12) 🧪 Diferencia Técnica entre Trabajo y Avance 
+## 11) 🧪 Diferencia Técnica entre Trabajo y Avance 
 
 ### Tabla Operativa
 
@@ -279,22 +246,6 @@ Arrastrar Tasks por inercia:
 **Trabajo** = Todo lo que pasa **antes** de que eso ocurra.
 
 ---
-
-## ✔️ Condiciones Mínimas para que Haya AVANCE
-
-Para que algo cuente como **avance**, deben cumplirse **todas** estas condiciones:
-
-- Está **deployado** en alguno de los entornos del equipo: `DEV`, `QA` o `PRD`.
-- Se puede **probar con un caso real**  
-  (input real → output correcto).
-- El sistema **cambió de estado**:
-  - hace algo nuevo, o
-  - dejó de fallar donde antes fallaba.
-
-> Si **falta una sola condición** → hubo **trabajo**, no hubo **avance**.
-
----
-
 ## 🛑 No es Avance
 - Está codeado pero **no subido**.
 - **Compila**, pero **no fue probado**.
@@ -309,7 +260,7 @@ Para que algo cuente como **avance**, deben cumplirse **todas** estas condicione
 ---
 
 ## 📢 Regla del Daily: 
-> **Si no lo puedo probar fuera de tu máquina, no es avance.**
+> **Hay avance solo si el cambio es observable en el sistema, verificable con evidencia y reproducible por cualquier integrante del equipo.**
 
 
 
