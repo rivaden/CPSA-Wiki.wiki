@@ -129,35 +129,6 @@ El trabajo se separa en **tres capas**:
 
 ## 6) Flujo Operativo Resumido del Sistema
 
-En el orden real de trabajo:
-
-    🚀 Llega un Proyecto al Backlog
-            │
-            ▼
-    📘 Se crea la Iniciativa
-            │
-            ▼
-    🧩 Se crean las Features
-       (mapa funcional)
-            │
-            ▼
-    🎯 Se priorizan Features
-            │
-            ▼
-    ✅ Solo Features activas
-          generan Tasks
-            │
-            ▼
-    🗓️ Tasks → Planificación
-            por Sprint
-            │
-            ▼
-    ⚙️ Avanza la Task
-          ↓
-        Avanza la Feature
-            │
-            ▼
-    🏁 Avanza la Feature
-          → Avanza la Iniciativa
+<img width="383" height="1038" alt="image" src="https://github.com/user-attachments/assets/76e5d9a3-4c1d-4ce9-b4f1-2834c35b6367" />
 
 
