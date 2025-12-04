@@ -265,29 +265,55 @@ Arrastrar Tasks por inercia:
 - acumula deuda de planificación.
 
 ---
+## 12) 🧪 Diferencia Técnica entre Trabajo y Avance 
 
-## 12) 🧪 Diferencia entre “Trabajo” y “Avance”
+### Tabla Operativa
 
-- **Trabajo:** tiempo invertido por el Dev.
-- **Avance:** impacto funcional real en la Feature.
+| Concepto | Qué es en la práctica                                                                 | Qué NO es                                                     | Ejemplos concretos                                                                 |
+|----------|----------------------------------------------------------------------------------------|---------------------------------------------------------------|--------------------------------------------------------------------------------------|
+| **Trabajo** | Horas que un Dev estuvo codificando, configurando, probando o analizando              | Que algo ya funcione en el sistema                            | Programé, armé la lógica, hice pruebas locales, ajusté el flujo                      |
+| **Avance**  | Algo que ya corre en el entorno del equipo (DEV / QA / PRD) y funciona como se esperaba | Código sin subir, pruebas a medias, cosas solo en local       | Endpoint responde OK en QA, validación pasa en DEV, bug ya no ocurre en PRD          |
 
-Solo cuenta como avance lo que:
-- está validado,
-- tiene evidencia,
-- movió el estado funcional del sistema.
+---
+**Avance** = Algo que ya funciona en un entorno del equipo y **se puede probar**.  
+**Trabajo** = Todo lo que pasa **antes** de que eso ocurra.
 
 ---
 
-## 13) 🧱 Principio Final de Coherencia del Sistema
+## ✔️ Condiciones Mínimas para que Haya AVANCE
 
-- No se prioriza sin estimar.
-- No se estima sin capacidad.
-- No se planifica sin pasar filtros.
+Para que algo cuente como **avance**, deben cumplirse **todas** estas condiciones:
 
-Romper ese orden genera:
-- sobrecarga crónica,
-- incumplimientos recurrentes,
-- pérdida de confiabilidad del tablero.
+- Está **deployado** en alguno de los entornos del equipo: `DEV`, `QA` o `PRD`.
+- Se puede **probar con un caso real**  
+  (input real → output correcto).
+- El sistema **cambió de estado**:
+  - hace algo nuevo, o
+  - dejó de fallar donde antes fallaba.
+
+> Si **falta una sola condición** → hubo **trabajo**, no hubo **avance**.
 
 ---
+
+## 🛑 No es Avance
+- Está codeado pero **no subido**.
+- **Compila**, pero **no fue probado**.
+- “**Anda en mi máquina**”.
+---
+
+## ✅ Sí es Avance
+- En **QA pasó correctamente**.
+- En **PRD el error ya no ocurre**.
+- La **funcionalidad aparece operativa** para el usuario o el sistema.
+
+---
+
+## 📢 Regla del Daily: > **Si no lo puedo probar fuera de tu máquina, no es avance.**
+
+
+
+
+---
+
+
 
