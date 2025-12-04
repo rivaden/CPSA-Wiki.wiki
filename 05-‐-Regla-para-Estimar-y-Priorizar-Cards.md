@@ -178,16 +178,41 @@ Nunca se planifican Tasks de Features **sin prioridad activa**.
 
 ---
 
-## 8) 📶 Escala Oficial de Prioridad de Tasks
+## 8) 📶 Escala Oficial de Prioridad de Tasks — Versión Final Operativa
 
-| Prioridad | Definición Operativa |
-|----------|-----------------------|
-| P1 | Si no se hace, se detiene la Feature o el proceso productivo |
-| P2 | Si no se hace, se frena una parte importante de la Feature |
-| P3 | Aporta avance, pero no bloquea |
-| P4 | Ajuste menor, no afecta el progreso |
+| Prioridad | Nombre corto          | Qué se bloquea si NO se hace                                   | Indicadores técnicos observables                                                                 | Tratamiento en el Sprint                                                                 |
+|------------|------------------------|------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|
+| **P1 🔥** | Incidente crítico      | 🛑 Operación en PRD o Feature crítica completa del Sprint        | PRD caído, usuarios sin poder operar, datos productivos incorrectos, integración productiva rota, cierre diario/mensual imposible | **Entra siempre.** Desplaza cualquier otra Task. Se atiende primero.                       |
+| **P2 ⚠️** | Bloqueo de Feature     | ⛔ Una Feature del Sprint no puede cerrarse                     | QA bloqueado, dependencia técnica no resuelta, demo imposible, paso clave de la lógica de negocio sin implementar | **Entra sí o sí** si la Feature está en el Sprint. Se planifica después de los P1.        |
+| **P3 ✅** | Avance normal          | ▶️ El Sprint sigue avanzando aunque esta Task se demore        | Desarrollo funcional normal, refactor local necesario pero no bloqueo, mejora funcional no crítica | **Entra solo si hay capacidad** después de P1 y P2. Puede moverse de Sprint sin romper nada. |
+| **P4 🧹** | Orden / mejora menor   | ➖ No cambia el resultado del Sprint ni bloquea nada           | Ajustes visuales, limpieza de código, logging menor, documentación no crítica, README             | **No entra por defecto.** Solo si sobra capacidad o como trabajo de fondo.                |
 
-La prioridad no expresa voluntad, expresa **impacto técnico real**.
+---
+
+## 🎯 Regla Única de Decisión (la que manda de verdad)
+
+La prioridad se asigna por **lo que queda bloqueado de forma objetiva** si la Task no se hace.  
+**Nunca** por:
+
+- quién lo pide,
+- quién grita más fuerte,
+- qué “parece” urgente.
+
+---
+
+## 🧠 Mini-check mental para el Dev antes de elegir la prioridad
+
+> “Si esta Task no se hace a tiempo, ¿qué se frena exactamente?”
+
+- Si se frena **PRD o una Feature clave completa** → **P1 🔥**  
+- Si se frena **solo la Feature del Sprint** → **P2 ⚠️**  
+- Si **no se frena nada**, pero suma avance → **P3 ✅**  
+- Si **no cambia el resultado del Sprint**, solo ordena → **P4 🧹**
+
+---
+
+Este esquema, combinado con el **modelo de esfuerzo y capacidad**, convierte la planning en un proceso **técnico, defendible y repetible**, no en una discusión de percepciones, egos o urgencias inventadas.
+
 
 ---
 
@@ -265,13 +290,4 @@ Romper ese orden genera:
 - pérdida de confiabilidad del tablero.
 
 ---
-
-## 14) 📌 Resumen Ejecutivo (para Gerencia)
-
-- Solo las **Tasks** se estiman.
-- La estimación siempre es en **bloques**.
-- El esfuerzo siempre se **ajusta por multiproyecto**.
-- La planificación real es **máximo 26 h por persona**.
-- La prioridad se define por **impacto técnico real**, no por urgencias subjetivas.
-- Solo entra al Sprint lo que **pasa todos los filtros de realidad**.
 
