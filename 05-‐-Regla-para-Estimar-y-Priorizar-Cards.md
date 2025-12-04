@@ -308,7 +308,8 @@ Para que algo cuente como **avance**, deben cumplirse **todas** estas condicione
 
 ---
 
-## 📢 Regla del Daily: > **Si no lo puedo probar fuera de tu máquina, no es avance.**
+## 📢 Regla del Daily: 
+> **Si no lo puedo probar fuera de tu máquina, no es avance.**
 
 
 
