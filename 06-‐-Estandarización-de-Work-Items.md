@@ -126,15 +126,75 @@ Este modelo garantiza:
 - Eliminación de Tasks sueltas sin dueño.
 
 ---
+## 10) Contenido Obligatorio de un Work Item
 
-## 10) Resumen Ultra Corto
+Todo Work Item debe estar definido con los siguientes **5 campos obligatorios**.  
+Si falta alguno, **no es planificable ni cerrable**.
 
-- ITV → FTR → TKS → Subtasks técnicas  
-- BUG / DOC / RFC / MEJ indican **tipo de trabajo**, no nivel  
-- Toda ejecución pasa por **una TKS responsable**  
-- La Feature se controla por la **TKS**, no por subtasks sueltas  
+---
 
+### Contexto
+Marco breve de origen del requerimiento. Indica **de qué proyecto/Feature surge y por qué existe**.  
+Máximo 2–3 líneas.
 
+---
+
+### Qué
+**Entregable o cambio técnico concreto y observable.**  
+Define exactamente **qué se va a producir o modificar**.
+
+---
+
+### Cómo
+**Estrategia técnica resumida en pasos.**  
+Describe la lógica de ejecución sin microdetalle. Permite detectar dependencias o Sub-Tasks.
+
+---
+
+### Para qué
+**Impacto funcional u operativo.**  
+Indica qué habilita, mejora o desbloquea dentro de la Feature/Iniciativa.
+
+---
+
+### Resultado esperado
+**Condición objetiva de cierre.**  
+Define cómo se valida que el trabajo está terminado (archivo, aprobación, evidencia, entorno).
+
+---
+
+## Template estándar (copiar y pegar)
+
+<table width="100%">
+<tr>
+<td style="background:#0d1117; border:1px solid #30363d; border-radius:8px; padding:18px;">
+
+<h3 style="margin-top:0; color:#58a6ff;">🧩 Contexto</h3>
+<p style="color:#c9d1d9;"><i>Origen y necesidad del Work Item</i></p>
+
+<hr style="border:0; border-top:1px solid #30363d;">
+
+<h3 style="color:#7ee787;">🎯 Qué</h3>
+<p style="color:#c9d1d9;"><i>Entregable o cambio técnico observable</i></p>
+
+<hr style="border:0; border-top:1px solid #30363d;">
+
+<h3 style="color:#f2cc60;">⚙️ Cómo</h3>
+<p style="color:#c9d1d9;"><i>Estrategia técnica resumida</i></p>
+
+<hr style="border:0; border-top:1px solid #30363d;">
+
+<h3 style="color:#ffa657;">📈 Para qué</h3>
+<p style="color:#c9d1d9;"><i>Impacto funcional u operativo</i></p>
+
+<hr style="border:0; border-top:1px solid #30363d;">
+
+<h3 style="color:#ff7b72;">✅ Resultado esperado</h3>
+<p style="color:#c9d1d9;"><i>Condición objetiva de cierre</i></p>
+
+</td>
+</tr>
+</table>
 
 
 
