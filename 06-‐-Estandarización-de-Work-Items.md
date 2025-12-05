@@ -1,4 +1,4 @@
-# 🧩 Script — Nomenclatura y Patrones de Estandarización de Work Items
+# 🧩 Nomenclatura y Patrones de Estandarización de Work Items
 
 ---
 
